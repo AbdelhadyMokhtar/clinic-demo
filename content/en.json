@@ -1,0 +1,448 @@
+{
+  "dir": "ltr",
+  "brand": {
+    "name": "Basma Dental",
+    "tagline": "Calm, careful dentistry"
+  },
+  "top": {
+    "hoursLabel": "Open:",
+    "hours": "Sat – Thu, 10 AM – 9 PM",
+    "callLabel": "Call:",
+    "call": "+20 115 972 2749"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services & prices",
+    "doctors": "Doctors",
+    "about": "About",
+    "reviews": "Reviews",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "actions": {
+    "book": "Book a visit",
+    "bookNow": "Book now",
+    "whatsapp": "Message us on WhatsApp",
+    "seeServices": "Services & prices",
+    "seeAll": "See all services",
+    "back": "Back",
+    "next": "Next",
+    "send": "Send on WhatsApp",
+    "call": "Call",
+    "menu": "Menu"
+  },
+  "home": {
+    "pageTitle": "Basma Dental | Dental clinic in Maadi",
+    "eyebrow": "Dental clinic in Maadi, Cairo",
+    "h1a": "Healthy teeth without",
+    "h1hl": "the anxiety",
+    "h1b": "or the waiting",
+    "lead": "Check-ups, treatment and cosmetic dentistry in a quiet place, with appointments booked in advance so reception is never crowded — and the price and plan written down before we start.",
+    "note": "Rated 4.9 / 5 by 214 patients",
+    "floatA_t": "Next opening",
+    "floatA_s": "Today, 6:30 PM",
+    "floatB_t": "Sterile instruments",
+    "floatB_s": "Single-use, sealed packs",
+    "trust": [
+      {
+        "t": "20-minute check-up",
+        "s": "Enough time to explain your case"
+      },
+      {
+        "t": "Published prices",
+        "s": "No surprises at the desk"
+      },
+      {
+        "t": "Strict sterilisation",
+        "s": "Single-use instruments"
+      },
+      {
+        "t": "WhatsApp booking",
+        "s": "Confirmed in minutes"
+      }
+    ],
+    "servicesKicker": "Services",
+    "servicesTitle": "From a check-up to an implant, all in one place",
+    "servicesLead": "Every service with its price and duration written down. The first visit sets the exact plan, and nothing happens without your approval.",
+    "docsKicker": "The team",
+    "docsTitle": "Four doctors, each with a speciality",
+    "docsLead": "Cases move between the team internally, so your file goes to the right doctor without you telling the story again.",
+    "aboutKicker": "About",
+    "aboutTitle": "A small clinic with real time for each patient",
+    "aboutLead": "Basma opened in 2019 with one simple rule: a patient should understand their case and leave comfortable. So the day is capped, and check-ups get their full time.",
+    "aboutPoints": [
+      "A written plan and price before treatment starts",
+      "Spaced appointments, so no long waits",
+      "WhatsApp follow-up after the visit",
+      "Ministry-of-health sterilisation for every instrument"
+    ],
+    "reviewsKicker": "Reviews",
+    "reviewsTitle": "What patients said afterwards",
+    "reviewsLead": "Sample reviews written for this demo — names and details are fictional.",
+    "faqKicker": "FAQ",
+    "faqTitle": "Questions that come up before a first visit",
+    "faqLead": "If your question isn't here, send it on WhatsApp.",
+    "ctaTitle": "Need a check-up? Book in a minute",
+    "ctaText": "Pick a service and a time that works, and the request reaches us on WhatsApp ready to read."
+  },
+  "services": {
+    "pageTitle": "Services & prices | Basma Dental",
+    "crumbs": "Home / Services & prices",
+    "title": "Services & prices",
+    "lead": "Every price is listed before the session. The final figure is set after the check-up and written into your treatment plan before anything starts.",
+    "note": "Prices in Egyptian pounds and include the check-up and follow-up. Anything extra is quoted before it is done.",
+    "items": [
+      {
+        "id": "checkup",
+        "name": "Check-up & consultation",
+        "desc": "Full examination plus a written treatment plan",
+        "duration": "20 min",
+        "price": "EGP 250"
+      },
+      {
+        "id": "cleaning",
+        "name": "Scaling & polishing",
+        "desc": "Ultrasonic removal of tartar and stains",
+        "duration": "45 min",
+        "price": "EGP 900"
+      },
+      {
+        "id": "filling",
+        "name": "Tooth-coloured filling",
+        "desc": "Composite filling, single visit, painless",
+        "duration": "60 min",
+        "price": "EGP 1,200"
+      },
+      {
+        "id": "root",
+        "name": "Root canal",
+        "desc": "Saving a tooth with an inflamed nerve",
+        "duration": "90 min",
+        "price": "EGP 3,500"
+      },
+      {
+        "id": "whitening",
+        "name": "Laser whitening",
+        "desc": "One session, visible change from the first",
+        "duration": "60 min",
+        "price": "EGP 4,500"
+      },
+      {
+        "id": "crown",
+        "name": "Zirconia crown",
+        "desc": "A crown matched to your own tooth colour",
+        "duration": "2 visits",
+        "price": "EGP 6,500"
+      },
+      {
+        "id": "implant",
+        "name": "Dental implant",
+        "desc": "Swiss implant plus crown, 5-year warranty",
+        "duration": "120 min",
+        "price": "EGP 18,000"
+      },
+      {
+        "id": "ortho",
+        "name": "Orthodontics",
+        "desc": "Metal or clear braces, depending on the case",
+        "duration": "Consultation first",
+        "price": "From EGP 25,000"
+      },
+      {
+        "id": "kids",
+        "name": "Children's dentistry",
+        "desc": "Gentle check-ups and treatment from age 3",
+        "duration": "40 min",
+        "price": "EGP 600"
+      }
+    ],
+    "includesTitle": "What the price covers",
+    "includes": [
+      "The check-up and the follow-up after the visit",
+      "Local anaesthetic and all materials used",
+      "A written copy of the treatment plan",
+      "A free review visit within 14 days"
+    ],
+    "includesKicker": "Details"
+  },
+  "doctors": {
+    "pageTitle": "Doctors | Basma Dental",
+    "crumbs": "Home / Doctors",
+    "title": "The team",
+    "lead": "Four doctors across different specialities; every case goes to the right one.",
+    "items": [
+      {
+        "id": "mariam",
+        "name": "Dr. Mariam El-Shazly",
+        "role": "Orthodontist",
+        "exp": "12 years",
+        "tags": [
+          "Braces",
+          "Clear aligners"
+        ]
+      },
+      {
+        "id": "ahmed",
+        "name": "Dr. Ahmed Fathy",
+        "role": "Implant & cosmetic specialist",
+        "exp": "15 years",
+        "tags": [
+          "Implants",
+          "Cosmetic"
+        ]
+      },
+      {
+        "id": "salma",
+        "name": "Dr. Salma Abdel Rahman",
+        "role": "Paediatric dentist",
+        "exp": "8 years",
+        "tags": [
+          "Children",
+          "Prevention"
+        ]
+      },
+      {
+        "id": "karim",
+        "name": "Dr. Karim Mansour",
+        "role": "Endodontics & restorative",
+        "exp": "10 years",
+        "tags": [
+          "Root canals",
+          "Fillings"
+        ]
+      }
+    ]
+  },
+  "about": {
+    "pageTitle": "About | Basma Dental",
+    "crumbs": "Home / About",
+    "title": "About Basma Dental",
+    "lead": "A dental clinic in Maadi built on the idea that a patient should understand what is happening in their mouth before it is done.",
+    "storyTitle": "The story",
+    "story1": "Basma opened in 2019 with one treatment room and two doctors. The idea was simple: book fewer patients per day so each one gets real time, and put the plan and the price in writing before anything starts.",
+    "story2": "Six years later we are four doctors and three rooms, and the same rule holds: nothing happens that isn't written down and agreed first.",
+    "valuesTitle": "How we work",
+    "values": [
+      {
+        "t": "Time",
+        "d": "At least 20 minutes for a check-up, with gaps between appointments."
+      },
+      {
+        "t": "Written prices",
+        "d": "The plan and its cost before treatment, no surprise add-ons."
+      },
+      {
+        "t": "Full sterilisation",
+        "d": "Single-use instruments and sealed sterile packs for every patient."
+      },
+      {
+        "t": "Follow-up",
+        "d": "A WhatsApp message after the visit to check how you are doing."
+      }
+    ],
+    "equipTitle": "Equipment",
+    "equip": [
+      "Digital panoramic X-ray (OPG)",
+      "Laser whitening unit",
+      "Ultrasonic scaler",
+      "Separate sterilisation room with positive air pressure"
+    ],
+    "stats": [
+      {
+        "n": "2019",
+        "l": "Founded"
+      },
+      {
+        "n": "4",
+        "l": "Doctors"
+      },
+      {
+        "n": "2,400",
+        "l": "Patients"
+      },
+      {
+        "n": "4.9",
+        "l": "Patient rating"
+      }
+    ]
+  },
+  "reviews": {
+    "pageTitle": "Reviews | Basma Dental",
+    "crumbs": "Home / Reviews",
+    "title": "Patient reviews",
+    "lead": "Sample reviews written for this demo. Names and details are fictional.",
+    "note": "These are fictional reviews inside a demo template, not real patients.",
+    "items": [
+      {
+        "name": "Mona A.",
+        "meta": "Scaling & polishing",
+        "text": "First time I left a dental clinic understanding everything. They explained the price and the plan before starting, and the place is very calm."
+      },
+      {
+        "name": "Tarek S.",
+        "meta": "Dental implant",
+        "text": "I was nervous about the implant, but the session was calmer than I expected. The WhatsApp follow-up afterwards made a real difference."
+      },
+      {
+        "name": "Heba M.",
+        "meta": "Orthodontics",
+        "text": "Appointments run on time, no waiting. Dr. Mariam explained every stage, which is why I kept going."
+      },
+      {
+        "name": "Youssef K.",
+        "meta": "Composite filling",
+        "text": "One visit and done. The filling matches the tooth colour — nobody noticed."
+      },
+      {
+        "name": "Dalia R.",
+        "meta": "Children's dentistry",
+        "text": "My daughter was scared; Dr. Salma had her laughing within minutes."
+      },
+      {
+        "name": "Omar H.",
+        "meta": "Laser whitening",
+        "text": "The difference showed after the first session, and the price was exactly what they quoted."
+      }
+    ]
+  },
+  "faq": {
+    "pageTitle": "FAQ | Basma Dental",
+    "crumbs": "Home / FAQ",
+    "title": "Frequently asked",
+    "lead": "The questions that come up most before a first visit.",
+    "items": [
+      {
+        "q": "Is a WhatsApp booking confirmed?",
+        "a": "Your request reaches us on WhatsApp and we confirm it within minutes during opening hours. The slot is yours once we reply."
+      },
+      {
+        "q": "Do you take insurance?",
+        "a": "No — payment is cash or mobile wallet. We can issue a detailed invoice if your insurer needs one."
+      },
+      {
+        "q": "Does treatment hurt?",
+        "a": "We use local anaesthetic for every procedure that needs it. Most patients describe pressure rather than pain."
+      },
+      {
+        "q": "From what age do you see children?",
+        "a": "From age 3. A child's first visit is a check-up and a look around, with no treatment."
+      },
+      {
+        "q": "What are your hours?",
+        "a": "Saturday to Thursday, 10 AM to 9 PM. Friday, 2 PM to 9 PM."
+      },
+      {
+        "q": "Can large treatments be paid in instalments?",
+        "a": "Implants and orthodontics can be split into payments tied to treatment stages, written into the plan."
+      },
+      {
+        "q": "I have sudden pain — what do I do?",
+        "a": "Message us on WhatsApp with the word \"pain\" and we will try to fit you in the same day if a slot is free."
+      }
+    ]
+  },
+  "booking": {
+    "title": "Book a visit",
+    "sub": "Four short steps; the request reaches us on WhatsApp with everything filled in.",
+    "step1": "Service",
+    "step2": "Doctor",
+    "step3": "Time",
+    "step4": "Your name",
+    "serviceLabel": "Choose a service",
+    "servicePlaceholder": "Pick from the list",
+    "doctorLabel": "Choose a doctor",
+    "doctorAny": "Any available doctor",
+    "dateLabel": "Date",
+    "timeLabel": "Time",
+    "timeHint": "Pick one of the available times",
+    "nameLabel": "Name",
+    "namePlaceholder": "Your name",
+    "summaryTitle": "Request summary",
+    "sumService": "Service",
+    "sumDoctor": "Doctor",
+    "sumDate": "Date",
+    "sumTime": "Time",
+    "sumName": "Name",
+    "empty": "Not chosen yet",
+    "hint": "Tapping the button opens WhatsApp with everything written for you — nothing to type.",
+    "required": "Pick a service, a date and a time first.",
+    "waIntro": "Hello Basma Dental, I'd like to book a visit.",
+    "waService": "Service",
+    "waDoctor": "Doctor",
+    "waDate": "Date",
+    "waTime": "Time",
+    "waName": "Name",
+    "noSlots": "No free slots that day — try another date."
+  },
+  "contact": {
+    "pageTitle": "Contact | Basma Dental",
+    "crumbs": "Home / Contact",
+    "title": "Contact us",
+    "lead": "Book from the form, or message us on WhatsApp if you have a question first.",
+    "infoTitle": "Clinic details",
+    "phoneLabel": "Phone & WhatsApp",
+    "phone": "+20 115 972 2749",
+    "emailLabel": "Email",
+    "email": "hello@example.com",
+    "addressLabel": "Address",
+    "address": "24 El-Amla St., Maadi, Cairo",
+    "hoursTitle": "Opening hours",
+    "hours": [
+      {
+        "d": "Sat – Thu",
+        "t": "10:00 AM – 9:00 PM"
+      },
+      {
+        "d": "Friday",
+        "t": "2:00 PM – 9:00 PM"
+      }
+    ],
+    "mapTitle": "Getting here",
+    "mapNote": "Second floor, lift in the building. Nearest metro: Maadi."
+  },
+  "footer": {
+    "about": "A demo template for a dental clinic: a bilingual site with WhatsApp booking. All data is fictional.",
+    "linksTitle": "Site",
+    "servicesTitle": "Services",
+    "contactTitle": "Contact",
+    "demo": "Demo — not client work",
+    "rights": "All rights reserved to the demo template",
+    "case": "Case study"
+  },
+  "case": {
+    "back": "Back to the demo",
+    "pill": "Demo — not client work",
+    "title": "The Basma template: a dental clinic site with WhatsApp booking",
+    "lead": "A seven-page dental clinic site, Arabic-first with an English version, where booking happens entirely on WhatsApp — no booking system, no server.",
+    "metaRole": "Role",
+    "metaRoleV": "Concept, UX, content",
+    "metaType": "Type",
+    "metaTypeV": "Static site (HTML/CSS/JS)",
+    "metaState": "State",
+    "metaStateV": "Demo for portfolio",
+    "s1": "The problem",
+    "s1p1": "Small dental clinics in Egypt book through reception, and reception is busy with payments and files. The patient waits on the phone, and slots get double-booked or lost.",
+    "s1p2": "Off-the-shelf booking systems cost a monthly subscription and need staff training, and many of them handle Arabic and right-to-left layout badly.",
+    "s1p3": "The question behind this build: can a simple site take a patient all the way to a complete WhatsApp message — no server, no subscription?",
+    "s2": "Decisions that shaped it",
+    "c1t": "Booking on WhatsApp",
+    "c1d": "No booking system, no patient account. The form collects service, doctor, date, time and name, then builds a ready WhatsApp message. The clinic confirms by reply — which is what already happens in practice.",
+    "c2t": "Arabic-first, not translated",
+    "c2d": "Layout and RTL direction are the starting point, and the Arabic copy is written as the original. The English page reuses the same layout with logical spacing (inline-start / inline-end).",
+    "c3t": "Price and duration on every service",
+    "c3d": "Each service carries its price and its duration. That removes most \"how much?\" messages and lets a patient decide before arriving.",
+    "c4t": "A different look from salon templates",
+    "c4d": "Teal, mint and sand, with numbered service rows and circular doctor cards — not the Layan template in another colour.",
+    "s3": "What was built",
+    "b1": "Seven pages: home, services & prices, doctors, about, reviews, FAQ, contact.",
+    "b2": "A four-step booking form that filters doctors by service and builds available times from today's date.",
+    "b3": "Arabic/English switching without a reload, remembering the choice.",
+    "b4": "A local Arabic typeface (Almarai) and a Latin one (Outfit) — no external font requests.",
+    "s4": "Limits",
+    "s4p1": "This is a demo: the clinic name, doctors, prices and reviews are fictional, and no real patient or paying client is involved.",
+    "s4p2": "The code was built with AI assistance; my part was the concept, the UX, the content and the layout, not typing every line by hand.",
+    "s4p3": "There is no backend: no automatic confirmation and no database — the clinic confirms by replying on WhatsApp.",
+    "s5": "The link",
+    "s5p": "The site is published on GitHub Pages, and this case study is a static page inside it."
+  }
+}
