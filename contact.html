@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<title>تواصل | عيادة بسمة</title>
+<meta name="description" content="احجز موعدك في عيادة بسمة على واتساب: خدمة، طبيب، تاريخ ووقت، واسم — رسالة جاهزة.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Almarai-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="contact">
+<div id="site-header"></div>
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="crumbs" data-i18n="contact.crumbs"></p>
+      <h1 data-i18n="contact.title"></h1>
+      <p data-i18n="contact.lead"></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap contact-grid">
+      <div id="bookingHost"></div>
+
+      <aside>
+        <div class="info-card">
+          <h3 data-i18n="contact.infoTitle"></h3>
+          <div class="info-row">
+            <svg viewBox="0 0 24 24"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 6.5 6.5L17 13l4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.2 2 2 0 0 1 6.5 3z"/></svg>
+            <span><small data-i18n="contact.phoneLabel"></small><a href="#" data-render="phone-link" dir="ltr"></a></span>
+          </div>
+          <div class="info-row">
+            <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>
+            <span><small data-i18n="contact.emailLabel"></small><a href="#" data-render="email-link"></a></span>
+          </div>
+          <div class="info-row">
+            <svg viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            <span><small data-i18n="contact.addressLabel"></small><span data-i18n="contact.address"></span></span>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <h3 data-i18n="contact.hoursTitle"></h3>
+          <div class="hours" data-render="hours"></div>
+        </div>
+
+        <div class="info-card">
+          <h3 data-i18n="contact.mapTitle"></h3>
+          <p style="color:var(--ink-soft);font-size:14.5px" data-i18n="contact.mapNote"></p>
+          <a class="btn btn-wa" style="margin-block-start:16px;width:100%" id="waDirect" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5.6 0 1-.5 1-1l-.2-1-1.6-.6-.8.9c-1-.4-1.9-1.3-2.3-2.3l.9-.8L11 8.6l-1-.2c-.5 0-1 .4-1 1z"/></svg>
+            <span data-i18n="actions.whatsapp"></span>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/app.js"></script>
+<script>
+  // direct WhatsApp button (config value, no booking data)
+  (function () {
+    var a = document.getElementById('waDirect');
+    if (a && window.CONFIG) a.href = 'https://wa.me/' + CONFIG.whatsapp;
+  })();
+</script>
+</body>
+</html>
