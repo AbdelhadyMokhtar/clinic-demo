@@ -32,7 +32,7 @@
 
   function load(l) {
     if (cache[l]) return Promise.resolve(cache[l]);
-    return fetch("content/" + l + ".json?v=2").then(function (r) {
+    return fetch("content/" + l + ".json?v=3").then(function (r) {
       if (!r.ok) throw new Error("content " + r.status);
       return r.json();
     }).then(function (j) { cache[l] = j; return j; });
