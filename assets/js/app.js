@@ -90,7 +90,7 @@
     host.innerHTML =
       '<div class="topbar"><div class="wrap">' +
         '<span class="tb-item">' + ICON.clock + '<span data-i18n="top.hoursLabel"></span> <span data-i18n="top.hours"></span></span>' +
-        '<a class="tb-item" href="tel:' + (C.phone || "").replace(/\s/g, "") + '">' + ICON.phone + '<span data-i18n="top.callLabel"></span> <span dir="ltr">' + esc(C.phone || "") + '</span></a>' +
+        '<a class="tb-item" href="tel:' + (C.phone || "").replace(/\s/g, "") + '">' + ICON.phone + '<span data-i18n="top.callLabel"></span> <span class="phn" dir="ltr">' + esc(C.phone || "") + '</span></a>' +
       '</div></div>' +
       '<header class="site-head"><div class="wrap nav">' +
         '<a class="brand" href="index.html"><span class="mark">' + ICON.tooth + '</span>' +
@@ -127,7 +127,7 @@
             '<a href="case-study.html" data-i18n="footer.case"></a>' +
           '</div></div>' +
         '</div>' +
-        '<div class="foot-note"><span data-i18n="footer.rights"></span><span dir="ltr">' + esc(C.phone || "") + '</span></div>' +
+        '<div class="foot-note"><span data-i18n="footer.rights"></span><span class="phn" dir="ltr">' + esc(C.phone || "") + '</span></div>' +
       '</div></footer>';
     var fs = el("#footServices");
     if (fs && T) {

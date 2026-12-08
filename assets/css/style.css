@@ -386,3 +386,5 @@ details.q .a{padding-block:0 20px;color:var(--ink-soft);font-size:15px}
 .hero-art .art-panel{box-shadow:var(--shadow-lg)}
 .card:hover,.doc-card:hover{box-shadow:var(--shadow-lg)}
 .price,.amount{font-variant-numeric:tabular-nums}
+/* phone/number bidi isolation */
+.phn{unicode-bidi:isolate;direction:ltr;display:inline-block;white-space:nowrap}
