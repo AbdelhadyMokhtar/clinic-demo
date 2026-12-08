@@ -444,5 +444,54 @@
     "s4p3": "There is no backend: no automatic confirmation and no database — the clinic confirms by replying on WhatsApp.",
     "s5": "The link",
     "s5p": "The site is published on GitHub Pages, and this case study is a static page inside it."
+  },
+  "triage": {
+    "kicker": "Quick match",
+    "title": "Not sure which service you need? Pick what describes you",
+    "lead": "Choose the closest complaint and we will name the right service, then send you straight to booking it.",
+    "pick": "Your complaint",
+    "rec": "Suggested service",
+    "cta": "Book this service",
+    "wa": "Ask on WhatsApp",
+    "idle": "Pick a complaint on the left.",
+    "waMsg": "Hello Basma Dental, I would like to know the right service for:",
+    "items": [
+      {
+        "id": "pain",
+        "label": "Constant toothache",
+        "service": "root",
+        "note": "A lasting ache usually needs an exam first; it is often a root issue rather than a filling."
+      },
+      {
+        "id": "sens",
+        "label": "Sensitivity to hot and cold",
+        "service": "filling",
+        "note": "Recurring sensitivity is often early decay or an exposed neck, which a cosmetic filling fixes."
+      },
+      {
+        "id": "stain",
+        "label": "Yellowing or stains",
+        "service": "whitening",
+        "note": "If the teeth are sound and the stain is surface level, laser whitening is the fastest route."
+      },
+      {
+        "id": "miss",
+        "label": "Broken or missing tooth",
+        "service": "implant",
+        "note": "We check bone and gum first, then decide between an implant and a zirconia crown."
+      },
+      {
+        "id": "crowd",
+        "label": "Crooked teeth or gaps",
+        "service": "ortho",
+        "note": "Orthodontics works best started early; the exam sets the type and duration."
+      },
+      {
+        "id": "kids",
+        "label": "A child needing a checkup",
+        "service": "kids",
+        "note": "The kids clinic starts with a short get-acquainted visit before any treatment."
+      }
+    ]
   }
 }

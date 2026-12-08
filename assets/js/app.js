@@ -476,3 +476,122 @@
     document.body.classList.add("load-error");
   });
 })();
+
+/* ================= PRO layer: stagger reveal, count-up, smart triage ================= */
+(function () {
+  "use strict";
+  var C = window.CONFIG || {};
+  var RM = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  function lang() { return localStorage.getItem(C.storageKey || "basma-lang") || C.defaultLang || "ar"; }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]; }); }
+  function toNum(v) {
+    return parseFloat(String(v).replace(/[٠-٩]/g, function (d) { return "٠١٢٣٤٥٦٧٨٩".indexOf(d); }).replace(/[^0-9.]/g, "")) || 0;
+  }
+  function countUp(el) {
+    if (el.__c) return; el.__c = 1;
+    var raw = el.textContent.trim();
+    var m = raw.match(/^([^0-9٠-٩]*)([0-9٠-٩][0-9٠-٩,.]*)([^0-9]*)$/);
+    if (!m) return;
+    var pre = m[1], digits = m[2], suf = m[3], target = toNum(digits);
+    if (!isFinite(target) || target <= 0) return;
+    if (RM) return;
+    var dec = (digits.split(".")[1] || "").length, t0 = performance.now(), D = 900;
+    function step(now) {
+      var k = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - k, 3), v = target * e;
+      el.textContent = pre + (dec ? v.toFixed(dec) : Math.round(v).toLocaleString("en-US")) + suf;
+      if (k < 1) requestAnimationFrame(step); else el.textContent = raw;
+    }
+    el.textContent = pre + (dec ? (0).toFixed(dec) : "0") + suf;
+    requestAnimationFrame(step);
+  }
+
+  /* stagger the rendered lists */
+  function stagger() {
+    if (!("IntersectionObserver" in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        en.target.classList.add("in");
+        if (en.target.hasAttribute("data-cnt")) countUp(en.target);
+        io.unobserve(en.target);
+      });
+    }, { rootMargin: "0px 0px -30px 0px", threshold: 0.05 });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-render], .trust, .docs, .reviews, .faq"), function (h) {
+      Array.prototype.forEach.call(h.children, function (ch, i) {
+        if (ch.nodeType !== 1 || ch.classList.contains("reveal")) return;
+        ch.classList.add("reveal");
+        ch.style.setProperty("--d", Math.min(i, 7) * 70 + "ms");
+        io.observe(ch);
+      });
+    });
+    Array.prototype.forEach.call(document.querySelectorAll(".trust b, .t b, .stat b"), function (b) {
+      b.setAttribute("data-cnt", "");
+      io.observe(b);
+    });
+    setTimeout(function () {
+      Array.prototype.forEach.call(document.querySelectorAll(".reveal"), function (n) { n.classList.add("in"); });
+    }, 2000);
+  }
+
+  /* complaint -> recommended service */
+  function buildTriage(d) {
+    var host = document.querySelector("[data-render='services']");
+    if (!host || document.getElementById("proTriage")) return;
+    var sec = host.closest("section");
+    var tr = d && d.triage;
+    if (!sec || !tr || !tr.items || !tr.items.length) return;
+    var svc = {};
+    ((d.services && d.services.items) || []).forEach(function (s) { svc[s.id] = s.name; });
+    var wrap = document.createElement("section");
+    wrap.className = "section alt";
+    wrap.id = "proTriage";
+    wrap.innerHTML =
+      '<div class="wrap"><div class="pro-tr">' +
+      '<div class="pro-tr-hd"><span class="pro-k">' + esc(tr.kicker) + "</span><h2>" + esc(tr.title) + "</h2><p>" + esc(tr.lead) + "</p></div>" +
+      '<div class="pro-tr-bd"><div class="pro-tr-pick" id="proTrPick" role="group" aria-label="' + esc(tr.pick) + '"></div>' +
+      '<div class="pro-tr-out"><span class="pro-tr-k">' + esc(tr.rec) + '</span><b id="proTrName">—</b><p id="proTrNote">' + esc(tr.idle || "") + "</p>" +
+      '<div class="pro-tr-cta"><a class="btn btn-primary" id="proTrGo" href="contact.html"><span>' + esc(tr.cta) + "</span></a>" +
+      '<a class="btn btn-wa" id="proTrWa" href="https://wa.me/' + esc(C.whatsapp || "") + '" target="_blank" rel="noopener">' + esc(tr.wa) + "</a></div>" +
+      "</div></div></div></div>";
+    sec.parentNode.insertBefore(wrap, sec.nextSibling);
+    var pick = wrap.querySelector("#proTrPick");
+    tr.items.forEach(function (it) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "pro-tr-btn";
+      b.setAttribute("aria-pressed", "false");
+      b.innerHTML = "<span>" + esc(it.label) + '</span><i aria-hidden="true">+</i>';
+      b.addEventListener("click", function () {
+        Array.prototype.forEach.call(pick.children, function (x) { x.classList.remove("on"); x.setAttribute("aria-pressed", "false"); });
+        b.classList.add("on");
+        b.setAttribute("aria-pressed", "true");
+        var nm = svc[it.service] || it.label;
+        wrap.querySelector("#proTrName").textContent = nm;
+        wrap.querySelector("#proTrNote").textContent = it.note || "";
+        wrap.querySelector("#proTrGo").setAttribute("href", "contact.html?service=" + encodeURIComponent(it.service));
+        wrap.querySelector("#proTrWa").setAttribute("href", "https://wa.me/" + (C.whatsapp || "") + "?text=" + encodeURIComponent((tr.waMsg || "") + " " + it.label + " — " + nm));
+      });
+      pick.appendChild(b);
+    });
+    var first = pick.firstChild;
+    if (first) first.click();
+  }
+
+  function loadTriage() {
+    fetch("content/" + lang() + ".json?v=4").then(function (r) { return r.json(); }).then(buildTriage).catch(function () {});
+  }
+
+  document.addEventListener("click", function (e) {
+    if (e.target.closest("#langSwitch")) {
+      setTimeout(function () {
+        var old = document.getElementById("proTriage");
+        if (old) old.parentNode.removeChild(old);
+        loadTriage();
+      }, 700);
+    }
+  });
+
+  setTimeout(stagger, 260);
+  setTimeout(loadTriage, 520);
+  window.addEventListener("load", function () { setTimeout(stagger, 120); });
+})();
