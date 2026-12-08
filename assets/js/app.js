@@ -121,7 +121,7 @@
           '<div><h4 data-i18n="footer.linksTitle"></h4><div class="f-links">' + links + '</div></div>' +
           '<div><h4 data-i18n="footer.servicesTitle"></h4><div class="f-links" id="footServices"></div></div>' +
           '<div><h4 data-i18n="footer.contactTitle"></h4><div class="f-links">' +
-            '<a href="tel:' + (C.phone || "").replace(/\s/g, "") + '" dir="ltr">' + esc(C.phone || "") + '</a>' +
+            '<a href="tel:' + (C.phone || "").replace(/\s/g, "") + '" class="phn" dir="ltr">' + esc(C.phone || "") + '</a>' +
             '<a href="mailto:' + esc(C.email || "") + '">' + esc(C.email || "") + '</a>' +
             '<span data-i18n="contact.address"></span>' +
             '<a href="case-study.html" data-i18n="footer.case"></a>' +
