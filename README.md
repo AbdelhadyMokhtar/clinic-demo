@@ -6,6 +6,7 @@
 
 - الموقع: https://abdelhadymokhtar.github.io/clinic-demo/
 - دراسة الحالة: https://abdelhadymokhtar.github.io/clinic-demo/case-study.html
+- **شغال على GitHub Pages:** الموقع كله static (HTML/CSS/JS) من غير سيرفر ولا قاعدة بيانات، ومستضاف على GitHub Pages.
 
 الصفحات: الرئيسية، الخدمات والأسعار، الأطباء، عن العيادة، آراء المرضى، أسئلة شائعة، تواصل.
 
