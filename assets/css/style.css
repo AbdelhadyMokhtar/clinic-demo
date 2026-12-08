@@ -373,3 +373,16 @@ details.q .a{padding-block:0 20px;color:var(--ink-soft);font-size:15px}
 .nav-links.open{display:flex;position:absolute;inset-block-start:100%;inset-inline:0;background:#fff;flex-direction:column;align-items:flex-start;gap:2px;padding:14px 20px 18px;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
 .nav-links.open a{padding-block:9px;width:100%;font-size:16px}
 @media (max-width:760px){.site-head{position:sticky;top:0}}
+
+/* ---------- polish layer (visual pass) ---------- */
+:root{--s1:8px;--s2:16px;--s3:24px;--s4:40px;--s5:64px}
+.svc-price{font-variant-numeric:tabular-nums;font-weight:800;font-size:18px;color:var(--teal-deep)}
+.svc-row:hover{box-shadow:var(--shadow);border-radius:14px;border-bottom-color:transparent}
+.svc-arrow{transition:.18s}
+.svc-row:hover .svc-arrow{background:var(--teal);border-color:var(--teal);transform:translateX(-3px)}
+.svc-row:hover .svc-arrow svg{stroke:#fff}
+.section{padding-block:var(--s5)}
+.trust .t-item b{font-weight:800}
+.hero-art .art-panel{box-shadow:var(--shadow-lg)}
+.card:hover,.doc-card:hover{box-shadow:var(--shadow-lg)}
+.price,.amount{font-variant-numeric:tabular-nums}
